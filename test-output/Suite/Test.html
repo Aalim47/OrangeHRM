@@ -1,0 +1,220 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>0/14/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sat Feb 28 11:16:07 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>22 seconds (22796 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='Daffodil25A.Runner.runScenario()'><b>runScenario</b><br>Test class: Daffodil25A.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "", "This feature explains cucumber parameterization"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1772566631", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1772566631'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div></td>
+<td>1</td>
+<td>Daffodil25A.Runner@7530ad9c</td></tr>
+<tr>
+<td title='Daffodil25A.Runner.runScenario()'><b>runScenario</b><br>Test class: Daffodil25A.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "", "This feature explains cucumber parameterization"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div><a href='#' onClick='toggleBox("stack-trace669126787", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace669126787'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div></td>
+<td>2</td>
+<td>Daffodil25A.Runner@7530ad9c</td></tr>
+<tr>
+<td title='Daffodil25A.Runner.runScenario()'><b>runScenario</b><br>Test class: Daffodil25A.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "", "This feature explains cucumber parameterization"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div><a href='#' onClick='toggleBox("stack-trace897098843", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace897098843'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div></td>
+<td>1</td>
+<td>Daffodil25A.Runner@7530ad9c</td></tr>
+<tr>
+<td title='Daffodil25A.Runner.runScenario()'><b>runScenario</b><br>Test class: Daffodil25A.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "", "This feature explains cucumber parameterization"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div><a href='#' onClick='toggleBox("stack-trace8678215", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace8678215'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div></td>
+<td>2</td>
+<td>Daffodil25A.Runner@7530ad9c</td></tr>
+<tr>
+<td title='Daffodil25A.Runner.runScenario()'><b>runScenario</b><br>Test class: Daffodil25A.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "", "this feature tests all the functionalities of PIM Menu"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div><a href='#' onClick='toggleBox("stack-trace469383315", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace469383315'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div></td>
+<td>1</td>
+<td>Daffodil25A.Runner@7530ad9c</td></tr>
+<tr>
+<td title='Daffodil25A.Runner.runScenario()'><b>runScenario</b><br>Test class: Daffodil25A.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "", "This feature explains cucumber parameterization"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div><a href='#' onClick='toggleBox("stack-trace284746450", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace284746450'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div></td>
+<td>1</td>
+<td>Daffodil25A.Runner@7530ad9c</td></tr>
+<tr>
+<td title='Daffodil25A.Runner.runScenario()'><b>runScenario</b><br>Test class: Daffodil25A.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "", "This feature explains cucumber parameterization"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div><a href='#' onClick='toggleBox("stack-trace468154998", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace468154998'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div></td>
+<td>0</td>
+<td>Daffodil25A.Runner@7530ad9c</td></tr>
+<tr>
+<td title='Daffodil25A.Runner.runScenario()'><b>runScenario</b><br>Test class: Daffodil25A.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "", "This feature explains cucumber parameterization"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div><a href='#' onClick='toggleBox("stack-trace981876983", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace981876983'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div></td>
+<td>1</td>
+<td>Daffodil25A.Runner@7530ad9c</td></tr>
+<tr>
+<td title='Daffodil25A.Runner.runScenario()'><b>runScenario</b><br>Test class: Daffodil25A.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "", "This feature explains cucumber parameterization"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div><a href='#' onClick='toggleBox("stack-trace599601006", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace599601006'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div></td>
+<td>1</td>
+<td>Daffodil25A.Runner@7530ad9c</td></tr>
+<tr>
+<td title='Daffodil25A.Runner.runScenario()'><b>runScenario</b><br>Test class: Daffodil25A.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "", "This feature explains cucumber parameterization"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1241385933", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1241385933'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div></td>
+<td>1</td>
+<td>Daffodil25A.Runner@7530ad9c</td></tr>
+<tr>
+<td title='Daffodil25A.Runner.runScenario()'><b>runScenario</b><br>Test class: Daffodil25A.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "", "This feature explains cucumber parameterization"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1742498632", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1742498632'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div></td>
+<td>2</td>
+<td>Daffodil25A.Runner@7530ad9c</td></tr>
+<tr>
+<td title='Daffodil25A.Runner.runScenario()'><b>runScenario</b><br>Test class: Daffodil25A.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "", "This feature explains cucumber parameterization"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1746150957", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1746150957'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div></td>
+<td>1</td>
+<td>Daffodil25A.Runner@7530ad9c</td></tr>
+<tr>
+<td title='Daffodil25A.Runner.runScenario()'><b>runScenario</b><br>Test class: Daffodil25A.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "", "This feature explains cucumber parameterization"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1114221271", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1114221271'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div></td>
+<td>1</td>
+<td>Daffodil25A.Runner@7530ad9c</td></tr>
+<tr>
+<td title='Daffodil25A.Runner.runScenario()'><b>runScenario</b><br>Test class: Daffodil25A.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "", "This feature explains cucumber parameterization"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div><a href='#' onClick='toggleBox("stack-trace820069375", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace820069375'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.equalsIgnoreCase(String)&quot; because &quot;env&quot; is null
+	at com.base.Hooks.enterValidCredential(Hooks.java:24)
+</pre></div></td>
+<td>1</td>
+<td>Daffodil25A.Runner@7530ad9c</td></tr>
+</table><p>
+</body>
+</html>
